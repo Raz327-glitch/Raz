@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Page 1 - Biodata | Raz Yusninatul Fakrul Nabil</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background: radial-gradient(circle at top, #1f0936 0%, #09090b 65%);
+            color: #f4f4f5;
+            padding: 28px 18px 60px;
+            display: flex;
+            justify-content: center;
+        }
+
+        .wrapper {
+            width: 100%;
+            max-width: 740px;
+        }
+
+        .nav-bar {
+            background: #111114;
+            border: 1px solid rgba(168, 85, 247, 0.35);
+            border-radius: 16px;
+            padding: 18px;
+            margin-bottom: 22px;
+            text-align: center;
+            box-shadow: 0 12px 30px rgba(0, 0, 0, 0.6);
+        }
+
+        .nav-bar h1 {
+            font-size: 19px;
+            margin-bottom: 12px;
+            color: #ffffff;
+        }
+
+        .nav-buttons {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 10px;
+        }
+
+        .nav-btn {
+            text-decoration: none;
+            background: #18181b;
+            color: #e4e4e7;
+            border: 1px solid #27272a;
+            padding: 9px 16px;
+            border-radius: 9px;
+            font-size: 13px;
+            font-weight: 600;
+            transition: 0.2s;
+        }
+
+        .nav-btn:hover {
+            border-color: #a855f7;
+            color: #d8b4fe;
+        }
+
+        .nav-btn.active {
+            background: linear-gradient(135deg, #9333ea, #581c87);
+            border-color: #a855f7;
+            color: #ffffff;
+            box-shadow: 0 6px 18px rgba(147, 51, 234, 0.35);
+        }
+
+        .page-card {
+            background: #111114;
+            border: 1px solid rgba(168, 85, 247, 0.35);
+            border-radius: 18px;
+            padding: 26px;
+            box-shadow: 0 20px 45px rgba(0, 0, 0, 0.7), 0 0 25px rgba(147, 51, 234, 0.14);
+        }
+
+        .page-tag {
+            display: inline-block;
+            font-size: 12px;
+            font-weight: 700;
+            color: #c084fc;
+            background: rgba(147, 51, 234, 0.16);
+            border: 1px solid rgba(192, 132, 252, 0.32);
+            padding: 5px 11px;
+            border-radius: 999px;
+            margin-bottom: 10px;
+        }
+
+        h2 {
+            font-size: 21px;
+            color: #ffffff;
+            margin-bottom: 14px;
+        }
+
+        h3 {
+            font-size: 15px;
+            color: #c084fc;
+            margin: 18px 0 8px;
+        }
+
+        .photo-wrap {
+            display: flex;
+            justify-content: center;
+            margin: 16px 0 18px;
+        }
+
+        .avatar-img {
+            width: 150px;
+            height: 150px;
+            object-fit: cover;
+            border-radius: 50%;
+            border: 3px solid #a855f7;
+            box-shadow: 0 0 22px rgba(168, 85, 247, 0.42);
+            background: #18181b;
+        }
+
+        p {
+            color: #d4d4d8;
+            font-size: 14px;
+            line-height: 1.7;
+            margin-bottom: 10px;
+        }
+
+        .info-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 12px;
+            margin: 14px 0;
+        }
+
+        .info-card {
+            background: #18181b;
+            border: 1px solid #2e1065;
+            border-radius: 12px;
+            padding: 14px;
+        }
+
+        .info-card strong {
+            display: block;
+            color: #a855f7;
+            font-size: 12px;
+            margin-bottom: 4px;
+            text-transform: uppercase;
+        }
+
+        ul {
+            margin: 8px 0 14px;
+            padding-left: 20px;
+            color: #d4d4d8;
+            font-size: 14px;
+            line-height: 1.7;
+        }
+
+        li {
+            margin-bottom: 6px;
+        }
+
+        .next-box {
+            margin-top: 22px;
+            padding-top: 16px;
+            border-top: 1px solid #27272a;
+            display: flex;
+            justify-content: flex-end;
+        }
+
+        .go-btn {
+            text-decoration: none;
+            background: linear-gradient(135deg, #9333ea, #581c87);
+            color: #ffffff;
+            padding: 10px 18px;
+            border-radius: 10px;
+            font-size: 14px;
+            font-weight: 700;
+            box-shadow: 0 8px 20px rgba(147, 51, 234, 0.3);
+        }
+
+        .go-btn:hover {
+            background: linear-gradient(135deg, #a855f7, #6b21a8);
+        }
+    </style>
+</head>
+<body>
+
+    <div class="wrapper">
+        <nav class="nav-bar">
+            <h1>Raz Yusninatul Fakrul Nabil</h1>
+            <div class="nav-buttons">
+                <a href="index.html" class="nav-btn active">Page 1: Biodata</a>
+                <a href="hobi.html" class="nav-btn">Page 2: Hobi & Matlamat</a>
+                <a href="borang.html" class="nav-btn">Page 3: Borang</a>
+            </div>
+        </nav>
+
+        <section class="page-card">
+            <span class="page-tag">PAGE 1 • BIODATA DIRI</span>
+            <h2>Biodata & Maklumat Asas</h2>
+
+            <div class="photo-wrap">
+                <img src="P.jpg" alt="Gambar Raz Yusninatul Fakrul Nabil" width="150" height="150" class="avatar-img">
+            </div>
+
+            <div class="info-grid">
+                <div class="info-card">
+                    <strong>Nama Penuh</strong>
+                    <span>Raz Yusninatul Fakrul Nabil Bin Mohd Radzi</span>
+                </div>
+                <div class="info-card">
+                    <strong>Nama Panggilan</strong>
+                    <span>Raz</span>
+                </div>
+                <div class="info-card">
+                    <strong>Tempat Tinggal</strong>
+                    <span>Jitra, Kedah, Malaysia</span>
+                </div>
+                <div class="info-card">
+                    <strong>Tarikh Lahir</strong>
+                    <span>06/04/2006</span>
+                </div>
+            </div>
+
+            <h3>Butiran Tambahan Biodata</h3>
+            <ul>
+                <li><strong>Warganegara:</strong> Malaysia</li>
+                <li><strong>Agama:</strong> ISLAM</li>
+                <li><strong>Status Perkahwinan:</strong> BUJANG</li>
+                <li><strong>Pendidikan Terkini:</strong> POLITEKNIK TUANKU SYED SIRAJUDDIN</li>
+                <li><strong>Pekerjaan / Status Semasa:</strong> Pelajar / Pembangun Web Pelatih</li>
+                <li><strong>Alamat E-mel:</strong> fakrulnabil333@gamil.com</li>
+                <li><strong>No. Telefon:</strong> 019-4788237</li>
+            </ul>
+
+            <h3>Biodata Penjaga</h3>
+            <ul>
+                <li><strong>Nama Penuh Ibu:</strong> Yuslina Binti MD Yusof</li>
+                <li><strong>Tarikh Lahir Ibu:</strong> 27/02/1972</li>
+                <li><strong>Pekerjaan Ibu:</strong> Jururawat</li>
+                <li><strong>Tempat Tinggal Ibu:</strong> No 327, lorong 5, Taman Cermai, Jitra, Kedah</li>
+                <li><strong>No. Telefon Ibu:</strong> 017-4468237</li>
+                <li><strong>Hobi Ibu:</strong> Membaca</li>
+            </ul>
+
+            <h3>Ringkasan Diri</h3>
+            <p>
+                Saya seorang yang berminat dalam dunia teknologi, pembinaan laman web, dan pembelajaran kendiri melalui VS Code.
+            </p>
+
+            <div class="next-box">
+                <a href="hobi.html" class="go-btn">Ke Page 2: Hobi & Matlamat →</a>
+            </div>
+        </section>
+    </div>
+
+</body>
+</html>

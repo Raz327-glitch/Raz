@@ -1,0 +1,420 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Page 3 - Borang & Pertanyaan | Raz Yusninatul Fakrul Nabil</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background: radial-gradient(circle at top, #1f0936 0%, #09090b 65%);
+            color: #f4f4f5;
+            padding: 28px 18px 60px;
+            display: flex;
+            justify-content: center;
+        }
+
+        .wrapper {
+            width: 100%;
+            max-width: 740px;
+        }
+
+        .nav-bar {
+            background: #111114;
+            border: 1px solid rgba(168, 85, 247, 0.35);
+            border-radius: 16px;
+            padding: 18px;
+            margin-bottom: 22px;
+            text-align: center;
+            box-shadow: 0 12px 30px rgba(0, 0, 0, 0.6);
+        }
+
+        .nav-bar h1 {
+            font-size: 19px;
+            margin-bottom: 12px;
+            color: #ffffff;
+        }
+
+        .nav-buttons {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 10px;
+        }
+
+        .nav-btn {
+            text-decoration: none;
+            background: #18181b;
+            color: #e4e4e7;
+            border: 1px solid #27272a;
+            padding: 9px 16px;
+            border-radius: 9px;
+            font-size: 13px;
+            font-weight: 600;
+            transition: 0.2s;
+        }
+
+        .nav-btn:hover {
+            border-color: #a855f7;
+            color: #d8b4fe;
+        }
+
+        .nav-btn.active {
+            background: linear-gradient(135deg, #9333ea, #581c87);
+            border-color: #a855f7;
+            color: #ffffff;
+            box-shadow: 0 6px 18px rgba(147, 51, 234, 0.35);
+        }
+
+        .page-card {
+            background: #111114;
+            border: 1px solid rgba(168, 85, 247, 0.35);
+            border-radius: 18px;
+            padding: 26px;
+            box-shadow: 0 20px 45px rgba(0, 0, 0, 0.7), 0 0 25px rgba(147, 51, 234, 0.14);
+        }
+
+        .page-tag {
+            display: inline-block;
+            font-size: 12px;
+            font-weight: 700;
+            color: #c084fc;
+            background: rgba(147, 51, 234, 0.16);
+            border: 1px solid rgba(192, 132, 252, 0.32);
+            padding: 5px 11px;
+            border-radius: 999px;
+            margin-bottom: 10px;
+        }
+
+        h2 {
+            font-size: 21px;
+            color: #ffffff;
+            margin-bottom: 10px;
+        }
+
+        h3 {
+            font-size: 15px;
+            color: #c084fc;
+            margin: 18px 0 8px;
+        }
+
+        p {
+            color: #d4d4d8;
+            font-size: 14px;
+            line-height: 1.7;
+            margin-bottom: 12px;
+        }
+
+        .reg-form {
+            display: grid;
+            gap: 14px;
+            margin-top: 14px;
+        }
+
+        .form-row {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 12px;
+        }
+
+        .form-group {
+            display: flex;
+            flex-direction: column;
+            gap: 6px;
+        }
+
+        label {
+            font-size: 13px;
+            font-weight: 600;
+            color: #f4f4f5;
+        }
+
+        input, select, textarea {
+            width: 100%;
+            background: #18181b;
+            border: 1px solid #27272a;
+            color: #f4f4f5;
+            padding: 10px 12px;
+            border-radius: 10px;
+            font-size: 14px;
+            font-family: inherit;
+        }
+
+        input:focus, select:focus, textarea:focus {
+            outline: none;
+            border-color: #a855f7;
+        }
+
+        .radio-group {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 14px;
+            padding: 8px 0;
+        }
+
+        .radio-item {
+            display: flex;
+            align-items: center;
+            gap: 6px;
+            font-size: 13px;
+            color: #d4d4d8;
+            font-weight: normal;
+            cursor: pointer;
+        }
+
+        .radio-item input {
+            width: auto;
+        }
+
+        .checkbox-row {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            font-size: 13px;
+            color: #d4d4d8;
+        }
+
+        .checkbox-row input {
+            width: auto;
+        }
+
+        .form-actions {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            margin-top: 6px;
+        }
+
+        .submit-btn {
+            background: linear-gradient(135deg, #9333ea, #581c87);
+            color: #ffffff;
+            border: none;
+            padding: 11px 18px;
+            border-radius: 10px;
+            font-size: 14px;
+            font-weight: 700;
+            cursor: pointer;
+            box-shadow: 0 8px 20px rgba(147, 51, 234, 0.3);
+        }
+
+        .submit-btn:hover {
+            background: linear-gradient(135deg, #a855f7, #6b21a8);
+        }
+
+        .reset-btn {
+            background: #18181b;
+            color: #e4e4e7;
+            border: 1px solid #27272a;
+            padding: 11px 16px;
+            border-radius: 10px;
+            font-size: 14px;
+            cursor: pointer;
+        }
+
+        .reset-btn:hover {
+            border-color: #a855f7;
+            color: #d8b4fe;
+        }
+
+        .form-result {
+            margin-top: 14px;
+            padding: 14px;
+            border-radius: 12px;
+            background: #18181b;
+            border: 1px solid #a855f7;
+            color: #d8b4fe;
+            font-size: 13px;
+            line-height: 1.65;
+            display: none;
+        }
+
+        .form-result.show {
+            display: block;
+        }
+
+        .next-box {
+            margin-top: 22px;
+            padding-top: 16px;
+            border-top: 1px solid #27272a;
+            display: flex;
+            justify-content: flex-start;
+        }
+
+        .back-btn {
+            text-decoration: none;
+            background: #18181b;
+            color: #f4f4f5;
+            border: 1px solid #27272a;
+            padding: 10px 16px;
+            border-radius: 10px;
+            font-size: 14px;
+            font-weight: 600;
+        }
+
+        .back-btn:hover {
+            border-color: #a855f7;
+            color: #d8b4fe;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="wrapper">
+        <nav class="nav-bar">
+            <h1>Raz Yusninatul Fakrul Nabil</h1>
+            <div class="nav-buttons">
+                <a href="index.html" class="nav-btn">Page 1: Biodata</a>
+                <a href="hobi.html" class="nav-btn">Page 2: Hobi & Matlamat</a>
+                <a href="borang.html" class="nav-btn active">Page 3: Borang</a>
+            </div>
+        </nav>
+
+        <section class="page-card">
+            <span class="page-tag">PAGE 3 • BORANG, PERTANYAAN & MAKLUM BALAS</span>
+            <h2>Borang Pendaftaran & Pertanyaan</h2>
+            <p>
+                Gunakan borang ini untuk mendaftar maklumat, mengajukan pertanyaan, atau menghantar maklum balas dan cadangan.
+            </p>
+
+            <form id="daftarForm" class="reg-form">
+                <h3>1. Maklumat Diri</h3>
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="namaPenuh">Nama Penuh</label>
+                        <input type="text" id="namaPenuh" placeholder="Contoh: Raz Yusninatul Fakrul Nabil" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="noTelefon">No. Telefon</label>
+                        <input type="tel" id="noTelefon" placeholder="Contoh: 019-4788237" required>
+                    </div>
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="emel">Alamat E-mel</label>
+                        <input type="email" id="emel" placeholder="Contoh: fakrulnabil333@gamil.com" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="tempatTinggal">Tempat Tinggal / Negeri</label>
+                        <input type="text" id="tempatTinggal" placeholder="Contoh: Jitra, Kedah" required>
+                    </div>
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="kategori">Kategori / Status</label>
+                        <select id="kategori">
+                            <option value="Pelajar">Pelajar</option>
+                            <option value="Pembangun Web Pelatih">Pembangun Web Pelatih</option>
+                            <option value="Pekerja">Pekerja</option>
+                            <option value="Pelawat / Rakan">Pelawat / Rakan</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="caraBalas">Keutamaan Cara Dihubungi</label>
+                        <select id="caraBalas">
+                            <option value="E-mel">E-mel</option>
+                            <option value="Telefon / WhatsApp">Telefon / WhatsApp</option>
+                            <option value="Mana-mana yang sesuai">Mana-mana yang sesuai</option>
+                        </select>
+                    </div>
+                </div>
+
+                <h3>2. Tujuan & Pertanyaan</h3>
+                <div class="form-group">
+                    <label>Jenis Urusan</label>
+                    <div class="radio-group">
+                        <label class="radio-item">
+                            <input type="radio" name="jenisUrusan" value="Pendaftaran" checked>
+                            <span>Pendaftaran</span>
+                        </label>
+                        <label class="radio-item">
+                            <input type="radio" name="jenisUrusan" value="Pertanyaan">
+                            <span>Pertanyaan</span>
+                        </label>
+                        <label class="radio-item">
+                            <input type="radio" name="jenisUrusan" value="Maklum Balas / Cadangan">
+                            <span>Maklum Balas / Cadangan</span>
+                        </label>
+                        <label class="radio-item">
+                            <input type="radio" name="jenisUrusan" value="Kerjasama / Projek">
+                            <span>Kerjasama / Projek</span>
+                        </label>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="tajukPertanyaan">Tajuk Pertanyaan / Perkara</label>
+                    <input type="text" id="tajukPertanyaan" placeholder="Contoh: Pertanyaan tentang latihan HTML & VS Code" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="soalanMesej">Butiran Pertanyaan / Mesej / Catatan</label>
+                    <textarea id="soalanMesej" rows="4" placeholder="Tulis soalan, pertanyaan, maklum balas, atau catatan anda di sini..." required></textarea>
+                </div>
+
+                <label class="checkbox-row">
+                    <input type="checkbox" id="sahMaklumat" required>
+                    <span>Saya mengesahkan bahawa maklumat dan pertanyaan yang diisi dalam borang ini adalah benar.</span>
+                </label>
+
+                <div class="form-actions">
+                    <button type="submit" class="submit-btn">Hantar Borang & Pertanyaan</button>
+                    <button type="reset" class="reset-btn" onclick="resetKeputusan()">Kosongkan</button>
+                </div>
+            </form>
+
+            <div id="keputusanBorang" class="form-result"></div>
+
+            <div class="next-box">
+                <a href="hobi.html" class="back-btn">← Kembali ke Page 2</a>
+            </div>
+        </section>
+    </div>
+
+    <script>
+        const borang = document.getElementById("daftarForm");
+        const kotakKeputusan = document.getElementById("keputusanBorang");
+
+        borang.addEventListener("submit", function (event) {
+            event.preventDefault();
+
+            const nama = document.getElementById("namaPenuh").value.trim();
+            const telefon = document.getElementById("noTelefon").value.trim();
+            const emel = document.getElementById("emel").value.trim();
+            const lokasi = document.getElementById("tempatTinggal").value.trim();
+            const kategori = document.getElementById("kategori").value;
+            const caraBalas = document.getElementById("caraBalas").value;
+            const jenisUrusan = document.querySelector('input[name="jenisUrusan"]:checked').value;
+            const tajuk = document.getElementById("tajukPertanyaan").value.trim();
+            const mesej = document.getElementById("soalanMesej").value.trim();
+
+            kotakKeputusan.innerHTML = `
+                <strong>Borang & Pertanyaan Diterima (Paparan Sementara):</strong><br>
+                Nama: ${nama}<br>
+                No. Telefon: ${telefon}<br>
+                E-mel: ${emel}<br>
+                Tempat Tinggal: ${lokasi}<br>
+                Kategori: ${kategori}<br>
+                Jenis Urusan: ${jenisUrusan}<br>
+                Cara Dihubungi: ${caraBalas}<br>
+                Tajuk: ${tajuk}<br>
+                Mesej / Pertanyaan: ${mesej}
+            `;
+            kotakKeputusan.classList.add("show");
+        });
+
+        function resetKeputusan() {
+            kotakKeputusan.innerHTML = "";
+            kotakKeputusan.classList.remove("show");
+        }
+    </script>
+
+</body>
+</html>
